@@ -1,0 +1,24 @@
+# Env & secrets
+.env
+.env.local
+*.env
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Build artifacts
+.tmp/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,93 @@
+{
+  "eventId": "test-event-0000-0000-0000",
+  "eventType": "FORM_RESPONSE",
+  "createdAt": "2026-01-15T14:32:00.000Z",
+  "data": {
+    "responseId": "test-response-0001",
+    "submissionId": "test-submission-0001",
+    "respondentId": "test-respondent-0001",
+    "formId": "EXAMPLE",
+    "formName": "Client Onboarding",
+    "createdAt": "2026-01-15T14:32:00.000Z",
+    "fields": [
+      {
+        "key": "company_name",
+        "label": "Company Name",
+        "type": "INPUT_TEXT",
+        "value": "Acme Labs"
+      },
+      {
+        "key": "website",
+        "label": "Website",
+        "type": "INPUT_LINK",
+        "value": "https://acmelabs.example.com"
+      },
+      {
+        "key": "contact_name",
+        "label": "Your Name",
+        "type": "INPUT_TEXT",
+        "value": "Jordan Blake"
+      },
+      {
+        "key": "contact_email",
+        "label": "Email Address",
+        "type": "INPUT_EMAIL",
+        "value": "jordan@acmelabs.example.com"
+      },
+      {
+        "key": "contact_phone",
+        "label": "Phone Number",
+        "type": "INPUT_PHONE_NUMBER",
+        "value": "+1-555-0100"
+      },
+      {
+        "key": "target_industries",
+        "label": "Target Industries",
+        "type": "INPUT_TEXT",
+        "value": "SaaS B2B, mid-market fintech, HR tech"
+      },
+      {
+        "key": "target_titles",
+        "label": "Target Titles",
+        "type": "INPUT_TEXT",
+        "value": "VP Engineering, Director of Platform, CTO"
+      },
+      {
+        "key": "tone",
+        "label": "Preferred Tone",
+        "type": "DROPDOWN",
+        "value": "Professional + direct. Zero fluff. Proof > claims."
+      },
+      {
+        "key": "sending_persona",
+        "label": "Sending Persona",
+        "type": "INPUT_TEXT",
+        "value": "Founder / CEO"
+      },
+      {
+        "key": "reply_handling",
+        "label": "Reply Handling",
+        "type": "DROPDOWN",
+        "value": "We handle replies and book meetings on our calendar"
+      },
+      {
+        "key": "scheduling_link",
+        "label": "Scheduling Link",
+        "type": "INPUT_LINK",
+        "value": "https://cal.com/acmelabs/intro"
+      },
+      {
+        "key": "has_existing_database",
+        "label": "Do you have an existing lead database?",
+        "type": "DROPDOWN",
+        "value": "No"
+      },
+      {
+        "key": "existing_database_details",
+        "label": "If yes, describe it",
+        "type": "TEXTAREA",
+        "value": ""
+      }
+    ]
+  }
+}

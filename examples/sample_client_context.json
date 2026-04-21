@@ -1,0 +1,43 @@
+{
+  "client": {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "company_name": "Acme Labs",
+    "slug": "acme-labs",
+    "industry": "SaaS B2B",
+    "website": "https://acmelabs.example.com",
+    "created_at": "2026-01-15T14:32:00Z",
+    "updated_at": "2026-01-15T14:32:00Z"
+  },
+  "onboarding": {
+    "id": "00000000-0000-0000-0000-000000000002",
+    "client_id": "00000000-0000-0000-0000-000000000001",
+    "status": "pending",
+    "contact_name": "Jordan Blake",
+    "contact_email": "jordan@acmelabs.example.com",
+    "contact_phone": "+1-555-0100",
+    "target_industries": "SaaS B2B, mid-market fintech, HR tech",
+    "target_titles": "VP Engineering, Director of Platform, CTO",
+    "tone": "Professional + direct. Zero fluff. Proof > claims.",
+    "sending_persona": "Founder / CEO",
+    "reply_handling": "We handle replies and book meetings on our calendar",
+    "scheduling_link": "https://cal.com/acmelabs/intro",
+    "existing_database_details": "No existing database.",
+    "form_data": {
+      "fields": [],
+      "submitted_at": "2026-01-15T14:32:00Z",
+      "form_name": "Client Onboarding"
+    },
+    "submitted_at": "2026-01-15T14:32:00Z"
+  },
+  "form_data": {
+    "fields": [],
+    "submitted_at": "2026-01-15T14:32:00Z",
+    "form_name": "Client Onboarding"
+  },
+  "intelligence": null,
+  "transcript_summary": null,
+  "icp_research": null,
+  "foundational_copy": null,
+  "offers": [],
+  "company_name": "Acme Labs"
+}

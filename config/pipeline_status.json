@@ -1,0 +1,20 @@
+{
+  "states": ["pending", "researching", "offers_generated", "plan_built", "ready", "error"],
+  "initial": "pending",
+  "transitions": {
+    "pending": ["researching", "error"],
+    "researching": ["offers_generated", "error"],
+    "offers_generated": ["plan_built", "error"],
+    "plan_built": ["ready", "error"],
+    "ready": [],
+    "error": ["researching", "pending"]
+  },
+  "descriptions": {
+    "pending": "Form submitted, waiting for pipeline to start",
+    "researching": "Intelligence + scrutinize + ICP + copy research in progress",
+    "offers_generated": "Offers generated and scored, ready for campaign plan",
+    "plan_built": "Campaign plan complete, ready for kickoff",
+    "ready": "All deliverables ready, kickoff email drafted",
+    "error": "Pipeline error — see logs"
+  }
+}

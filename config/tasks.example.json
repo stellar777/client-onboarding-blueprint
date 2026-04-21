@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {"name": "Domain purchase + DNS setup", "priority": "high", "description": "Set up sending domains, configure SPF/DKIM/DMARC"},
+    {"name": "Inbox creation", "priority": "high", "description": "Create sending inboxes, 80/20 split"},
+    {"name": "Inbox warmup (3 weeks)", "priority": "high", "description": "Start warmup on all inboxes, monitor deliverability"},
+    {"name": "Lead sourcing — initial batch", "priority": "high", "description": "Pull first 2,000 leads matching ICP"},
+    {"name": "Lead enrichment + verification", "priority": "normal", "description": "Waterfall enrich, verify emails, clean list"},
+    {"name": "Email copy — draft sequences", "priority": "high", "description": "Write 3-4 sequence variants from approved offers"},
+    {"name": "Client copy approval", "priority": "normal", "description": "Send sequences to client for review/approval"},
+    {"name": "Campaign setup in sequencer", "priority": "normal", "description": "Configure campaigns, load leads, set schedules"},
+    {"name": "Test launch (500/offer)", "priority": "normal", "description": "Launch test campaigns, 500 sends per offer"},
+    {"name": "Week 1 metrics review", "priority": "normal", "description": "Pull open/reply rates, identify winners/losers"},
+    {"name": "Optimize + scale winners", "priority": "normal", "description": "Kill <2% reply, optimize 2-5%, scale >5%"},
+    {"name": "Reply handling setup", "priority": "normal", "description": "Configure reply classification + forwarding"},
+    {"name": "LinkedIn profile optimization", "priority": "high", "description": "Optimize client LinkedIn headline, about, featured section"},
+    {"name": "LinkedIn content plan approval", "priority": "normal", "description": "Share 4-week content plan for client approval"},
+    {"name": "Week 1 LinkedIn posts — draft + schedule", "priority": "normal", "description": "Draft and schedule Tue/Wed/Thu posts"},
+    {"name": "LinkedIn DM sequence setup", "priority": "normal", "description": "Configure connection request + follow-up templates"},
+    {"name": "Signal routing setup", "priority": "normal", "description": "Configure signal thresholds and channel routing"},
+    {"name": "Post-publish engagement protocol training", "priority": "low", "description": "Share Loom on post-publish engagement protocol"}
+  ]
+}
